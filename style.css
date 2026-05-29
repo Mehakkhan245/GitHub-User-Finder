@@ -1,0 +1,57 @@
+body {
+  font-family: Arial;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.container {
+  text-align: center;
+  width: 350px;
+}
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+input {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+}
+button {
+  padding: 10px;
+  border: none;
+  background: #333;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.card img {
+  width: 100px;
+  border-radius: 50%;
+}
+.info {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: blue;
+}
+.hidden {
+  display: none;
+}
+#message {
+  color: red;
+}
